@@ -1,0 +1,13 @@
+<html>
+    <head>
+        <title>
+            School Introduction
+        </title>
+    </head>
+    <body>
+        <h1> My School </h1>
+        <p> my school is Al Haadi School, and it is located in <a href=https://www.google.com/maps/place/Al+Haadi+School/@43.7785458,-79.2519428,17z/data=!3m1!4b1!4m6!3m5!1s0x89d4d1aa7ba47fcb:0x693dd25cc238b4a3!8m2!3d43.778542!4d-79.2493679!16s%2Fg%2F1v75sx9q?entry=ttu&g_ep=EgoyMDI2MDEyNy4wIKXMDSoASAFQAw%3D%3D>690 Progress Avenue</a><br>
+        <center><h3>There are around 200 students</h3></center>
+        <center><h1><b>It is a private school</b></h1></center>
+    </body>
+</html>
